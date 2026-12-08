@@ -24,4 +24,4 @@ If this policy changes, the new version will be posted at this address with a ne
 
 ## Contact
 
-Questions about this policy: [open an issue](https://github.com/debmis/notesboard-privacy/issues) in this repository.
+Questions about this policy: email [stackandflowtech@gmail.com](mailto:stackandflowtech@gmail.com).
